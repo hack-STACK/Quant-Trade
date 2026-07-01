@@ -1,0 +1,12 @@
+[project]
+name = "quant-trading"
+timezone = "UTC"
+
+[paths]
+raw_data = "data/raw"
+processed_data = "data/processed"
+features = "data/features"
+models = "data/models"
+
+[logging]
+level = "INFO"
